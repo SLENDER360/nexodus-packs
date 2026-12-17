@@ -1,0 +1,12 @@
+{
+    "Schema":  1,
+    "Addons":  [
+                   {
+                       "Code":  "NEXODUS-TRACE",
+                       "Id":  "nexodus-trace",
+                       "Name":  "Nexodus Trace",
+                       "ManifestUrl":  "https://github.com/SLENDER360/nexodus-packs/releases/download/nex-nexodus-trace-0-5-0-631c243048db-0/manifest.json",
+                       "Retired":  false
+                   }
+               ]
+}
