@@ -1,7 +1,1 @@
-{
-    "Version":  "1.0.1",
-    "InstallerUrl":  "https://github.com/SLENDER360/nexodus-packs/releases/download/client-1.0.1/NexodusSetup-1.0.1.exe",
-    "Sha256":  "c375d851cf16798831cf9efa26f8bc15a348de441a70cedc00c851ea023477d1",
-    "Size":  5728256,
-    "Notes":  "Quita el cambio de nombre y foto del perfil, aviso Privacidad en Ajustes, y mejoras en el Manager."
-}
+{"Version":"1.0.2","InstallerUrl":"https://github.com/SLENDER360/nexodus-packs/releases/download/client-1.0.2/NexodusSetup-1.0.2.exe","Sha256":"5e49c5caf946bac3c8468c237a393bda871bc2fb5df87174e986f4c2d833b54c","Size":5732864,"Notes":"Mas seguro: desinstalacion completa desde Ajustes, datos de addons borrables, actualizaciones firmadas y addons de hasta 40 GB por archivo.","Signature":"Y4ZSvsm6FIYwBCazYt2BPEDzLry9THXAit93cryrEv1Io278tSRxg+ewXCzIefbCYTW30EcorKFQWsOlpuOYY47P048FPoXYAxdS5Qkp4tAjyqbeZk0TbnU6ql+zDrPtmpbFABackqvdRXSW/ebjUQ5BNHvijxPhGDputG8AyfL/HeVx8NEYuCQcpk+t3OZsCv/nE9yqp8JHCKaugMFi/l0HjyiDJ9VIGa2LZOzj6Nfu2iEPSf/yb1lq2JzDRQn5BVzKQfJiDo7FuCBy8EmhjdNGY0bgPjkyZkblw5QqRfPVF0dn0gdZ3Pzdwi2VMyxD0187KcmWBMmudxvSpHBt8/MpJtuXj/dFZU72RYDfVHeVFvYXIAkFkEoltZPycVGjO/4R/o06XwLVKVGVkSZ1CAAmvf5hFw4F+5zaCtsCVk8+/ry37MjGJD1Q7RfO5c3tb718Y062VstqiS+T02Hr3s1BRKAFm6y8YZJ4FkL4nw3ypBIbVoQs81+OQTpqCsR8"}
