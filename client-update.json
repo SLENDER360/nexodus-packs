@@ -1,7 +1,7 @@
-﻿{
-    "Version":  "0.1.0",
-    "InstallerUrl":  "https://github.com/SLENDER360/nexodus-packs/releases/download/client-0.1.0/NexodusSetup-0.1.0.exe",
-    "Sha256":  "66798e222a49fbe52c658f7e13332f1c9b6279f5aa4b43cf8bf7338442df0005",
-    "Size":  5728768,
-    "Notes":  ""
+{
+    "Version":  "1.0.1",
+    "InstallerUrl":  "https://github.com/SLENDER360/nexodus-packs/releases/download/client-1.0.1/NexodusSetup-1.0.1.exe",
+    "Sha256":  "c375d851cf16798831cf9efa26f8bc15a348de441a70cedc00c851ea023477d1",
+    "Size":  5728256,
+    "Notes":  "Quita el cambio de nombre y foto del perfil, aviso Privacidad en Ajustes, y mejoras en el Manager."
 }
