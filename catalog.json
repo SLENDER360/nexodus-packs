@@ -90,14 +90,6 @@
                       "Retired":  true
                   },
                   {
-                      "Code":  "NEXOUL",
-                      "Name":  "NexoulS",
-                      "ManifestUrl":  "https://github.com/SLENDER360/nexodus-packs/releases/download/nex-NexoulServer-1-8-0-572b14c42301-0/manifest.json",
-                      "Kind":  null,
-                      "Id":  "NexoulServer",
-                      "Retired":  true
-                  },
-                  {
                       "Code":  "14NA",
                       "Name":  "armor14n",
                       "ManifestUrl":  "https://github.com/SLENDER360/nexodus-packs/releases/download/nex-armor14n-0-25-08c7971a74ec-0/manifest.json",
@@ -127,6 +119,14 @@
                       "ManifestUrl":  "https://github.com/SLENDER360/nexodus-packs/releases/download/nex-armor14n-0-45-0-d7cc5eb82347-0/manifest.json",
                       "Kind":  "Flash",
                       "Id":  "armor14n",
+                      "Retired":  false
+                  },
+                  {
+                      "Code":  "NEXOUL",
+                      "Name":  "Nexoul",
+                      "ManifestUrl":  "https://github.com/SLENDER360/nexodus-packs/releases/download/nex-nexoul-1-0-b0fca26b1786-0/manifest.json",
+                      "Kind":  null,
+                      "Id":  "nexoul",
                       "Retired":  false
                   }
               ]
