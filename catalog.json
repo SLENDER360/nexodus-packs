@@ -123,8 +123,8 @@
                   },
                   {
                       "Code":  "NEXOUL",
-                      "Name":  "Nexoul",
-                      "ManifestUrl":  "https://github.com/SLENDER360/nexodus-packs/releases/download/nex-nexoul-1-1-3112b5688cd2-0/manifest.json",
+                      "Name":  "nexoul",
+                      "ManifestUrl":  "https://github.com/SLENDER360/nexodus-packs/releases/download/nex-nexoul-1-5-6404cf3f6301-0/manifest.json",
                       "Kind":  null,
                       "Id":  "nexoul",
                       "Retired":  false
